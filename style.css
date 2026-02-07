@@ -1,0 +1,25 @@
+* {
+  margin: 0;
+}
+.img-cat {
+  width: 100px;
+  border-radius: 50px;
+}
+.container {
+  text-align: center;
+  width: 150px;
+  height: 100px;
+  display: inline-block;
+}
+.stats {
+  color: gray;
+}
+.button {
+  background-color: rgb(6, 178, 247);
+  color: white;
+  border-radius: 20px;
+  text-decoration: none;
+  border: none;
+  margin-top: 10px;
+  width: 2;
+}
